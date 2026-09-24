@@ -1,13 +1,13 @@
 Summary:	An image viewer and browser utility
 Summary(pl.UTF-8):	Przeglądarka obrazków
 Name:		pix
-Version:	3.4.10
+Version:	3.4.11
 Release:	1
 License:	GPL v2+
 Group:		X11/Applications/Graphics
 #Source0Download: https://github.com/linuxmint/pix/tags
 Source0:	https://github.com/linuxmint/pix/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	574a2f372c409c4b316f595e978d2c62
+# Source0-md5:	7ca0d06998862d6d67764b456576c92a
 Patch0:		%{name}-types.patch
 URL:		https://github.com/linuxmint/pix
 BuildRequires:	automake
