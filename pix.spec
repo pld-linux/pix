@@ -1,13 +1,13 @@
 Summary:	An image viewer and browser utility
 Summary(pl.UTF-8):	Przeglądarka obrazków
 Name:		pix
-Version:	3.4.11
-Release:	2
+Version:	3.4.14
+Release:	1
 License:	GPL v2+
 Group:		X11/Applications/Graphics
 #Source0Download: https://github.com/linuxmint/pix/tags
 Source0:	https://github.com/linuxmint/pix/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	7ca0d06998862d6d67764b456576c92a
+# Source0-md5:	fbb512cf1d5a9b15bf64838bd8be0b9f
 Patch0:		%{name}-types.patch
 URL:		https://github.com/linuxmint/pix
 BuildRequires:	automake
@@ -25,13 +25,13 @@ BuildRequires:	gsettings-desktop-schemas-devel
 BuildRequires:	gstreamer-devel >= 1.0.0
 BuildRequires:	gstreamer-plugins-base-devel >= 1.0.0
 BuildRequires:	gtk+3-devel >= 3.16
-# webkit2gtk-4.0 or webkit2-3.0; libsoup3 is not supported yet
+# webkit2gtk-4.0 or webkit2gtk-3.0; libsoup3 is not supported yet
 BuildRequires:	gtk-webkit4-devel >= 1.10.0
 BuildRequires:	json-glib-devel >= 0.15.0
 BuildRequires:	lcms2-devel >= 2.6
 BuildRequires:	libchamplain-devel >= 0.12
 BuildRequires:	libheif-devel >= 1.11
-BuildRequires:	libjpeg-devel
+BuildRequires:	libjpeg-devel >= 8
 BuildRequires:	libjxl-devel >= 0.3.0
 BuildRequires:	libpng-devel
 BuildRequires:	libraw-devel >= 0.14
@@ -55,24 +55,24 @@ Requires(post,postun):	desktop-file-utils
 Requires(post,postun):	glib2 >= 1:2.54.0
 Requires(post,postun):	gtk-update-icon-cache
 Requires(post,postun):	hicolor-icon-theme
-Requires:	brasero-libs >= 3.2.0
-Requires:	clutter >= 1.12.0
-Requires:	colord >= 1.3
-Requires:	exiv2-libs >= 0.21
-Requires:	glib2 >= 1:2.54.0
+Requires:	brasero-libs%{?_isa} >= 3.2.0
+Requires:	clutter%{?_isa} >= 1.12.0
+Requires:	colord%{?_isa} >= 1.3
+Requires:	exiv2-libs%{?_isa} >= 0.21
+Requires:	glib2%{?_isa} >= 1:2.54.0
 Requires:	gsettings-desktop-schemas
-Requires:	gtk+3 >= 3.16
-Requires:	gtk-webkit4 >= 1.10.0
+Requires:	gtk+3%{?_isa} >= 3.16
+Requires:	gtk-webkit4%{?_isa} >= 1.10.0
 Requires:	hicolor-icon-theme
-Requires:	json-glib >= 0.15.0
-Requires:	lcms2 >= 2.6
-Requires:	libchamplain >= 0.12
-Requires:	libjxl >= 0.3.0
-Requires:	librsvg >= 2.34.0
-Requires:	libsecret >= 0.11
-Requires:	libsoup >= 2.42
-Requires:	libwebp >= 0.2.0
-Requires:	xapps >= 2.5.0
+Requires:	json-glib%{?_isa} >= 0.15.0
+Requires:	lcms2%{?_isa} >= 2.6
+Requires:	libchamplain%{?_isa} >= 0.12
+Requires:	libjxl%{?_isa} >= 0.3.0
+Requires:	librsvg%{?_isa} >= 2.34.0
+Requires:	libsecret%{?_isa} >= 0.11
+Requires:	libsoup%{?_isa} >= 2.42
+Requires:	libwebp%{?_isa} >= 0.2.0
+Requires:	xapps%{?_isa} >= 2.5.0
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
@@ -91,7 +91,7 @@ wielodystrybucyjnego, wielośrodowiskowego oprogramowania.
 Summary:	Pix development files
 Summary(pl.UTF-8):	Pliki programistyczne Pix
 Group:		X11/Development/Libraries
-Requires:	gtk+3-devel >= 3.16
+Requires:	gtk+3-devel%{?_isa} >= 3.16
 
 %description devel
 This package provides header files for developing Pix extensions.
